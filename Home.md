@@ -1564,6 +1564,9 @@ GET https://api.openweathermap.org/data/2.5/forecast?q=London&appid=YOUR_API_KEY
 }
 ```
 
+*  Status Code - 200 OK
+*  Response Time - 361ms
+
 📌 Notes
 * Units:
   *  metric: Celsius
